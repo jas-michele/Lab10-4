@@ -8,6 +8,10 @@ export function AuthProvider({ children }) {
     const login = () => setIsAuthenticed(true);
     const logout = () => setIsAuthenticed(false)
 
-    
+    return (
+        <AuthContext.Provider value={{ isAuthenticated, login, logout}}>
+            {children}
+        </AuthContext.Provider>
+    )
 }
 
